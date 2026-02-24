@@ -1,0 +1,5 @@
+{
+  "name": "BBW Manager",
+  "description": "A comprehensive wrestling show management application to manage rosters, events, matches, and storylines, replacing a legacy WordPress Pods system.",
+  "requestFramePermissions": []
+}
